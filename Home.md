@@ -4,7 +4,7 @@ In due course, we will start creating some documentation for this project.
 
 ## Available class files
 
-Currently, this repository provides three class files:  
+Currently, this repository provides four class files:  
 * `ouexam.cls` for exam papers and their solutions  
 * `ouab.cls` for assignment booklets (TMAs and CMAs)  
 * `outn.cls` for tutor notes and samples solutions (this is in beta: some features not yet available)
