@@ -7,6 +7,7 @@ In due course, we will start creating some documentation for this project.
 Currently, this repository provides three class files:  
 * `ouexam.cls` for exam papers and their solutions  
 * `ouab.cls` for assignment booklets (TMAs and CMAs)  
+* `outn.cls` for tutor notes and samples solutions (this is in beta: some features not yet available)
 * `ouicma.cls` for paper-based icma files (e.g. for offender learners)
 
 ## Getting started: what to download
@@ -14,7 +15,7 @@ Currently, this repository provides three class files:
 To get started with one of these, download the following into your working folder (i.e. where you plan to save your files):
 * The appropriate class file (see above)
 * The corresponding template tex file (e.g. `abtemplate.tex` for the `ouab.cls` class file)
-* The two logo files: download both the .eps and .pdf versions.
+* The two logo files: download both the .eps and .pdf versions. We switched to use the new OU logo in early April 2016, so if you have previously used these class files, then you should download the new ones.
 
 The reason for downloading both logo files is that while you may be happy using `pdflatex` to compile your document (which will use the PDF version only), the DPU/LTS need to use the EPS version for the final production process (for good reasons related to embedding fonts suitable for the printers).
 
