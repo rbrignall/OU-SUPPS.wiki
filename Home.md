@@ -1,6 +1,6 @@
 Welcome to the OU-SUPPS wiki!
 
-In due course, we will start creating some documentation for this project.
+Some documentation is available in `documentation/ou-supps.pdf`.
 
 ## Available class files
 
