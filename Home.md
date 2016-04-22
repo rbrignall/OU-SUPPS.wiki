@@ -27,3 +27,8 @@ Once you've saves your files where you want, open the template tex file in your 
 
 If that all works, then you are ready to start editing. Regrettably, there is currently no documentation for the files, but the template tex files contain some comments to help to get going: the system is designed to be self-explanatory.
 
+## Problems? Missing features?
+
+Please report issues to Robert Brignall.
+
+If you have a requirement specific to your module (or to a small collection of modules), then you may need to find your own solution (but Robert is happy to help) -- remember that these class files use standard latex, so normal packages will work. [TeX.StackExchange](http://tex.stackexchange.com/) contains a wealth of expertise to help you.
